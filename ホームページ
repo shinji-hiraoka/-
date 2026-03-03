@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shinji's Site</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to right, #141e30, #243b55);
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      margin-top: 150px;
+      font-size: 60px;
+    }
+    p {
+      font-size: 22px;
+    }
+    button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-size: 18px;
+      background: white;
+      color: #243b55;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome</h1>
+  <p>これは自分専用ホームページです。</p>
+  <button onclick="alert('未来は自分で作る。')">Click</button>
+</body>
+</html>
